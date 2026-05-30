@@ -7,3 +7,4 @@ if (require.main === module) {
   console.log(urlSlug(input));
 }
 module.exports = urlSlug;
+// unicode
